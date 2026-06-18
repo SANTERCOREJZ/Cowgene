@@ -1,0 +1,31 @@
+{
+    "TIME": 5000,
+    "LENGTH": 10000,
+    "GROW_SPEED": 5,
+    "GRASS_START": 10,
+    "GRASS_MAX": 30,
+    "COWS_COUNT": 3000,
+    "ATP_START": 100,
+    "BREED_TYPE": 1,
+    "BIRTH_COUNT": 3,
+    "BIRTH_ENERGY": 50,
+    "MUTATION_RATE": 0.3,
+    "AGE_MIN": 50,
+    "AGE_MULT": 0.05,
+    "AGE_T_WEIGHT": 0.01,
+    "CLIMATES": {
+        "Polar": [0, 1, 2, 1],
+        "Middle": [1, 2, 3, 2],
+        "Equator": [2, 3, 3, 3]
+    },
+    "SOILS": {
+        "desert": 0,
+        "steppe": 1,
+        "field": 2,
+        "forest": 3
+    },
+    "SCENARIO": "B",
+    "SCENARIO_NAME": "High Population Density",
+    "DESERT_FRACTION": 0.0,
+    "MOVEMENT_COST_MULT": 1.0
+}

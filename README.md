@@ -53,21 +53,14 @@ Each scenario is run with 3 random seeds. Each run: **3000 cows** (1000 per inte
 
 ```
 .
-├── src/
-│   └── intelligence_experiments_v2.ipynb   # main simulation notebook
-│
+├── intelligence_experiments.ipynb   # main simulation notebook
+├── final_report.pdf                 # final course report
+├── final_presentation.pdf           # final presentation
 ├── configs/
-│   ├── scenario_A.json
-│   ├── scenario_B.json
-│   └── scenario_C.json
-│
-├── data/
-│   └── results/                            # CSV outputs from all 9 runs
-│
-├── figures/                                # generated plots
-│
-└── report/
-    └── report_final.pdf                    # final course report
+│   ├── scenario_a.json
+│   ├── scenario_b.json
+│   └── scenario_c.json
+└── results/                         # CSV outputs and figures from all runs
 ```
 
 ---
@@ -78,10 +71,10 @@ Each scenario is run with 3 random seeds. Each run: **3000 cows** (1000 per inte
 
 ```bash
 pip install numpy pandas matplotlib scipy jupyter
-jupyter notebook src/intelligence_experiments_v2.ipynb
+jupyter notebook intelligence_experiments.ipynb
 ```
 
-Scenario configs are loaded automatically from `configs/`. Results are written to `data/results/`.
+Scenario configs are loaded automatically from `configs/`. Results are written to `results/`.
 
 ---
 
@@ -98,7 +91,7 @@ Key modifications introduced in this section:
 
 ## Report
 
-The full analysis, methodology, and statistical results are in [`report/report_final.pdf`](report/report_final.pdf).
+The full analysis, methodology, and statistical results are in [`final_report.pdf`](final_report.pdf).
 
 ---
 

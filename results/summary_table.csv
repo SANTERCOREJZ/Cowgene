@@ -1,0 +1,10 @@
+Scenario,IQ Group,Final Population (mean),Final Population (std),Survival Rate %,Avg Energy
+A: Sparse Grass Distribution,Random Walk (IQ 1–3),1015,269,101.5,22.7
+A: Sparse Grass Distribution,Greedy Search (IQ 4–7),331,133,33.1,21.2
+A: Sparse Grass Distribution,Memory-Based (IQ 8–10),1080,655,108.0,21.9
+B: High Population Density,Random Walk (IQ 1–3),417,369,41.7,18.1
+B: High Population Density,Greedy Search (IQ 4–7),423,99,42.3,21.5
+B: High Population Density,Memory-Based (IQ 8–10),2509,393,250.9,22.1
+C: Expensive Movement,Random Walk (IQ 1–3),3663,879,366.3,23.3
+C: Expensive Movement,Greedy Search (IQ 4–7),815,156,81.5,22.9
+C: Expensive Movement,Memory-Based (IQ 8–10),1503,964,150.3,23.6
